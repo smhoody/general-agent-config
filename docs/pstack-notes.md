@@ -60,3 +60,8 @@ When to use each:
 ## Build
 
 * `/no-comments`: spawns a read-only reviewer agent with a short keep list: license headers, doc comments on a public API, links that explain what code can't, behavior forced by an external dependency you can't reshape. Everything else goes.
+
+
+## Ship
+
+* `/poteto-mode land the stack`: verifies all related PRs and requests to merge. Use this after finishing a design implementation with multiple PRs; the agent will use subagents to verify PRs independently with fresh context, and requests to merge after all the testing succeeds.
